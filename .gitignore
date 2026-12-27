@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Secrets / Environment
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+*.log
+
+# Large models & binaries (do not commit to Git)
+models/*.gguf
+models/*.bin
+models/*.safetensors
+models/bge-small-en-v1.5/
+bin/llama/
+*.zip
+
+# Local runtime database, caches & temporary uploads
+data/campuslens.db
+data/campuslens.db-*
+data/uploads/
+data/indexes/
+data/hf_cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
